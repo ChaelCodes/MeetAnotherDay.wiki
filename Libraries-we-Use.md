@@ -9,3 +9,6 @@
 
 # RSpec
 [RSpec](https://github.com/rspec/rspec) is our chosen test framework. It makes writing human-readable specs and pinpointing errors a lot easier. We understand that test suites are a time vs safety balance so we focus on testing logic that we've added to the application and avoid testing configured library code.
+
+# Seedbank
+[Seedbank](https://github.com/james2m/seedbank) is used to load our development environment with data and make it easier to get started. They should run automatically with `rake db:setup`.
