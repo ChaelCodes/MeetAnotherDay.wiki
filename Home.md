@@ -1,1 +1,1 @@
-Welcome to the ConfBuddies wiki!
+Welcome to the Untitled Friend App wiki!
