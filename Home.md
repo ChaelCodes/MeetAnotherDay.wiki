@@ -1,1 +1,1 @@
-Welcome to the Untitled Friend App wiki!
+Welcome to the Meet Another Day wiki!
